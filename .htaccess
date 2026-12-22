@@ -1,0 +1,10 @@
+# En el hosting el proyecto vive en public_html: todo pasa por la carpeta public,
+# así nadie puede abrir .env, config ni las demás carpetas.
+Options -Indexes
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
+<IfModule !mod_rewrite.c>
+    Require all denied
+</IfModule>
