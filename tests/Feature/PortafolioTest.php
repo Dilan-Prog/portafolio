@@ -95,6 +95,19 @@ class PortafolioTest extends TestCase
             ->assertDontSee('hstgr.cloud');
     }
 
+    public function test_mac_del_norte_muestra_los_disenos_de_figma(): void
+    {
+        $proyecto = collect(config('portafolio.proyectos'))->firstWhere('slug', 'mac-del-norte');
+        $respuesta = $this->get('/proyectos/mac-del-norte')->assertOk()
+            ->assertSeeText('Flujos y sistema de diseño en Figma');
+
+        $this->assertCount(4, $proyecto['interfaz']['capturas']);
+        foreach ($proyecto['interfaz']['capturas'] as $captura) {
+            $respuesta->assertSee('img/proyectos/'.$captura['archivo'], false);
+            $this->assertSame([$captura['ancho'], $captura['alto']], array_slice(getimagesize(public_path('img/proyectos/'.$captura['archivo'])), 0, 2));
+        }
+    }
+
     public function test_hotel_fratelli_muestra_su_evolucion_sin_marca_de_fecha(): void
     {
         $this->get('/proyectos/hotel-fratelli')->assertOk()

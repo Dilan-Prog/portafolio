@@ -122,7 +122,7 @@
                 <h2 id="t-habilidades">Mis habilidades en este proyecto</h2>
                 <div @class(['escenas', 'de-tres' => collect($proyecto['habilidades'])->reject(fn ($h) => isset($h['detalle']))->count() === 3])>
                     @foreach ($proyecto['habilidades'] as $habilidad => $h)
-                        <article @class(['caja', 'amplia' => isset($h['detalle'])])>
+                        <article @class(['caja', 'amplia' => isset($h['detalle']) || ($h['amplia'] ?? false)])>
                             @isset ($h['escena'])<x-escena :tipo="$h['escena']" :datos="$h['datos']" />@endisset
                             <h3>{{ $habilidad }}</h3>
                             <p class="tenue">{{ $h['texto'] }}</p>

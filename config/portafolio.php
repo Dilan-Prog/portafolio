@@ -365,7 +365,7 @@ return [
             'tipos' => ['tiendas'],
             'titulo' => 'Mac del Norte',
             'texto' => 'Tienda en línea de controles y equipo industrial, en desarrollo desde 2024.',
-            'tecnologias' => 'Laravel, Stripe, PayPal, n8n',
+            'tecnologias' => 'Laravel, Stripe, PayPal, n8n, Figma',
             'slug' => 'mac-del-norte',
             'resumen' => 'Tienda en línea de instrumentación, control y combustión industrial en Monterrey, con envíos a todo México. Trabajo en ella desde 2024.',
             'enlaces' => [
@@ -375,6 +375,23 @@ return [
                 ['archivo' => 'mac.webp', 'ancho' => 1260, 'alto' => 784, 'alt' => 'Portada de la tienda de Mac del Norte.'],
             ],
             'mapa' => ['titulo' => 'De la búsqueda al pedido', 'pasos' => ['Búsqueda en Google' => 'buscar', 'Página de la marca' => 'ventana', 'Carrito o cotización' => 'carrito', 'Pago en línea' => 'tarjeta']],
+            'interfaz' => [
+                'titulo' => 'Flujos y sistema de diseño en Figma',
+                'texto' => 'Documenté en Figma cómo se mueve un cliente por la tienda y con qué piezas se arma cada pantalla. Los componentes siguen el diseño atómico: de lo más pequeño a la sección completa.',
+                // No publicar la sección "HUECOS" del tablero de flujos: son pendientes internos de la tienda.
+                'capturas' => [
+                    ['archivo' => 'mac-figma-flow.webp', 'ancho' => 2332, 'alto' => 532, 'alt' => 'Flujo de carrito y checkout: qué pasa si el cliente no ha iniciado sesión, prefiere cotizar o no tiene una dirección guardada.'],
+                    ['archivo' => 'mac-figma-atomos.webp', 'ancho' => 2200, 'alto' => 824, 'alt' => 'Átomos: botones, campos de formulario y etiquetas con sus estados.'],
+                    ['archivo' => 'mac-figma-moleculas.webp', 'ancho' => 2200, 'alto' => 927, 'alt' => 'Moléculas: tarjeta de producto en tres casos, resumen del pedido y pasos de compra.'],
+                    ['archivo' => 'mac-figma-organismos.webp', 'ancho' => 2400, 'alto' => 530, 'alt' => 'Organismos: encabezado para escritorio, tableta y celular, con y sin sesión iniciada.'],
+                ],
+                'puntos' => [
+                    'Siete flujos' => ['flujo', 'Cuenta, catálogo, carrito, pago, cotización, pedidos y servicios. Cada decisión del cliente tiene su camino.'],
+                    'Átomos, moléculas y organismos' => ['carpeta', 'Un botón forma parte de una tarjeta, y la tarjeta de una sección. Las piezas se reutilizan en todas las pantallas.'],
+                    'Colores y medidas con nombre' => ['lapiz', 'Colores, tipografía, espacios y sombras se definen una sola vez y se aplican según su función.'],
+                ],
+                'nota' => 'Toca una imagen para verla completa.',
+            ],
             'tendencia' => [
                 // Datos de Mac del Norte: en false la sección solo se ve en tu computadora.
                 'publicar' => true,
@@ -396,11 +413,6 @@ return [
                     'escena' => 'recibo',
                     'datos' => ['titulo' => 'Tu pedido', 'filas' => ['Control de temperatura' => '$4,850', 'Válvula de gas' => '$6,300'], 'logos' => ['Stripe' => ['stripe.svg', 640, 268], 'PayPal' => ['paypal.png', 792, 210]]],
                 ],
-                'Cotizaciones' => [
-                    'texto' => 'Hice el módulo para armar cotizaciones y descargarlas en PDF.',
-                    'escena' => 'recibo',
-                    'datos' => ['titulo' => 'Cotización 318', 'filas' => ['2 controladores' => '$9,700', 'Envío' => 'Incluido'], 'sello' => 'Descargar PDF'],
-                ],
                 'Integración con Aspel' => [
                     'texto' => 'Conecté la tienda con los productos, precios y ventas del sistema administrativo.',
                     'escena' => 'estados',
@@ -415,6 +427,7 @@ return [
                     'texto' => 'Con la investigación de Semrush hice páginas por marca con datos estructurados y el catálogo para Google Merchant Center. En esta búsqueda, la tienda aparece en la primera página de Google (22 de diciembre de 2026).',
                     'escena' => 'resultado',
                     'datos' => ['busqueda' => 'control de temperatura dc1040', 'sitio' => 'www.macdelnorte.com', 'titulo' => 'Control de temperatura DC1040CT-101-000-E', 'texto' => 'SKU / Clave AL1-1123; Modelo DC1040CT-101-000-E; Marca Honeywell'],
+                    'amplia' => true,
                 ],
                 'Automatización con n8n' => [
                     'texto' => 'Conecté el CRM y WhatsApp para dar seguimiento a cada cotización sin que el vendedor tenga que acordarse.',
