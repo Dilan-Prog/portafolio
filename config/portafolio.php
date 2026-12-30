@@ -38,7 +38,7 @@ return [
         'Marketing' => ['SEO', 'Semrush', 'Google Ads', 'Search Console', 'Conversiones'],
         'Diseño' => ['Figma', 'Claude Design'],
         'Calidad' => ['QA', 'PHPUnit'],
-        'Procesos' => ['n8n'],
+        'Procesos' => ['n8n', 'Process Master'],
         'IA' => ['Claude', 'Desarrollo con IA'],
     ],
 
