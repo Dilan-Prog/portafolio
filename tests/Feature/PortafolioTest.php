@@ -181,7 +181,9 @@ class PortafolioTest extends TestCase
         $this->travelTo(now()->setDateTime(2026, 12, 31, 23, 59));
         $this->get('/')->assertSeeTextInOrder(['+4 años', 'en desarrollo web', '+3 años', 'en marketing digital', 'Mis cualidades', 'Liderazgo']);
         $this->travelTo(now()->setDateTime(2027, 1, 1, 0, 1));
-        $this->get('/')->assertSeeTextInOrder(['+5 años', '+4 años']);
+        $this->get('/')->assertSeeTextInOrder(['+4 años', 'en desarrollo web', '+4 años', 'en marketing digital']);
+        $this->travelTo(now()->setDateTime(2027, 12, 1, 0, 1));
+        $this->get('/')->assertSeeTextInOrder(['+5 años', 'en desarrollo web', '+4 años', 'en marketing digital']);
     }
 
     public function test_la_portada_muestra_las_preguntas_frecuentes(): void

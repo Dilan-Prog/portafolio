@@ -11,9 +11,9 @@ return [
     'descripcion' => 'Ingeniero full stack y especialista en marketing digital, SEO y SEM. Sistemas, tiendas y apps con Laravel, React y React Native.',
     'presentacion' => 'Soy ingeniero full stack y especialista en marketing digital, SEO y SEM. Programo la tienda o el sistema, hago que lo encuentren en Google y mido las ventas que genera.',
 
-    // Los años se calculan solos a partir de estas fechas, que vienen de LinkedIn
+    // Los años se calculan solos a partir de estas fechas
     'trayectoria' => [
-        'en desarrollo web' => '2022-01-01',
+        'en desarrollo web' => '2022-12-01',
         'en marketing digital' => '2023-01-01',
     ],
 
@@ -364,10 +364,10 @@ return [
             'portada' => 'mac.webp',
             'tipos' => ['tiendas'],
             'titulo' => 'Mac del Norte',
-            'texto' => 'Tienda en línea de controles y equipo industrial, en desarrollo desde 2024.',
+            'texto' => 'Tienda en línea de controles y equipo industrial. La desarrollé de 2024 a enero de 2027.',
             'tecnologias' => 'Laravel, Stripe, PayPal, n8n, Figma',
             'slug' => 'mac-del-norte',
-            'resumen' => 'Tienda en línea de instrumentación, control y combustión industrial en Monterrey, con envíos a todo México. Trabajo en ella desde 2024.',
+            'resumen' => 'Tienda en línea de instrumentación, control y combustión industrial en Monterrey, con envíos a todo México. Trabajé en ella de 2024 a enero de 2027.',
             'enlaces' => [
                 'Ver la tienda' => 'https://www.macdelnorte.com',
             ],
@@ -396,7 +396,7 @@ return [
                 // Datos de Mac del Norte: en false la sección solo se ve en tu computadora.
                 'publicar' => true,
                 'titulo' => 'Presencia en Google',
-                'texto' => 'Doy seguimiento en Search Console a las visitas que llegan desde Google y a las veces que aparece la tienda.',
+                'texto' => 'Di seguimiento en Search Console a las visitas que llegan desde Google y a las veces que aparece la tienda.',
                 'imagen' => 'mac-tendencia.webp',
                 'alt' => 'Gráfica diaria de clics e impresiones de la tienda en Google, sin cifras.',
                 'periodo' => ['Agosto de 2025', 'Diciembre de 2026'],
@@ -627,10 +627,10 @@ return [
     // Tomado del perfil de LinkedIn el 22 de diciembre de 2026
     'experiencia' => [
         ['periodo' => 'Febrero de 2026 a la fecha', 'titulo' => 'Desarrollador Full Stack', 'lugar' => 'Equiterm Industries', 'texto' => 'Desarrollo y mantengo el sistema de la empresa: tienda en línea, panel de administración, portal de clientes y app móvil.', 'etiquetas' => 'Laravel, MySQL, React, React Native'],
-        ['periodo' => 'Enero de 2025 a la fecha', 'titulo' => 'Ingeniero de software Full Stack', 'lugar' => 'Mac del Norte, en remoto', 'texto' => 'Diseño interfaces en Figma y desarrollo tiendas en línea con pagos, automatización y correo.', 'etiquetas' => 'Figma, Laravel, Google Ads'],
-        ['periodo' => 'Enero de 2024 a la fecha', 'titulo' => 'Especialista en posicionamiento web', 'lugar' => 'Mac del Norte, en remoto', 'texto' => 'Investigo palabras clave, corrijo el SEO técnico y escribo contenido para aparecer en Google.', 'etiquetas' => 'Semrush, Search Console, Google Analytics'],
-        ['periodo' => 'Enero de 2023 a la fecha', 'titulo' => 'Especialista en marketing', 'lugar' => 'Mac del Norte, en remoto', 'texto' => 'Creo y optimizo campañas de Google Ads para conseguir prospectos, y mido su resultado.', 'etiquetas' => 'Google Ads, conversiones, remarketing'],
-        ['periodo' => 'Enero de 2022 a la fecha', 'titulo' => 'Desarrollador Laravel', 'lugar' => 'Autónomo, en remoto', 'texto' => 'Desarrollo sitios y tiendas en línea a la medida, con pagos y conexión a otros servicios.', 'etiquetas' => 'Laravel, PHP, MySQL, JavaScript'],
+        ['periodo' => 'Enero de 2025 a enero de 2027', 'titulo' => 'Ingeniero de software Full Stack', 'lugar' => 'Mac del Norte, en remoto', 'texto' => 'Diseñé interfaces en Figma y desarrollé la tienda en línea con pagos, automatización y correo.', 'etiquetas' => 'Figma, Laravel, Google Ads'],
+        ['periodo' => 'Enero de 2024 a enero de 2027', 'titulo' => 'Especialista en posicionamiento web', 'lugar' => 'Mac del Norte, en remoto', 'texto' => 'Investigué palabras clave, corregí el SEO técnico y escribí contenido para aparecer en Google.', 'etiquetas' => 'Semrush, Search Console, Google Analytics'],
+        ['periodo' => 'Enero de 2023 a enero de 2027', 'titulo' => 'Especialista en marketing', 'lugar' => 'Mac del Norte, en remoto', 'texto' => 'Creé y optimicé campañas de Google Ads para conseguir prospectos, y medí su resultado.', 'etiquetas' => 'Google Ads, conversiones, remarketing'],
+        ['periodo' => 'Diciembre de 2022 a la fecha', 'titulo' => 'Desarrollador Laravel', 'lugar' => 'Autónomo, en remoto', 'texto' => 'Desarrollo sitios y tiendas en línea a la medida, con pagos y conexión a otros servicios.', 'etiquetas' => 'Laravel, PHP, MySQL, JavaScript'],
     ],
     'estudios' => [
         // Falta la carrera.
@@ -647,10 +647,10 @@ return [
     'preguntas' => [
         '¿Qué puesto buscas?' => 'Full Stack Developer. También me interesan los puestos que combinen desarrollo con SEO o Google Ads.',
         '¿Cuándo puedes empezar?' => 'De inmediato y a tiempo completo.',
-        '¿Cuánta experiencia tienes?' => 'Trabajo en desarrollo web desde 2022 y en marketing digital desde 2023.',
+        '¿Cuánta experiencia tienes?' => 'Trabajo en desarrollo web desde diciembre de 2022 y en marketing digital desde 2023.',
         '¿Cuál es tu proyecto más grande?' => 'El sistema de Equiterm Industries. Reúne ventas, almacén, producción, servicio y finanzas en 218 tablas, y escribí 608 de sus 713 commits.',
         '¿Has trabajado en equipo?' => 'Sí. Desarrollé Dental SaaS con otros cuatro compañeros y lo presentamos en la EXPROM 2026.',
-        '¿Trabajas de forma remota?' => 'Sí. Vivo en Cuernavaca, Morelos, y busco trabajo híbrido o remoto. Ya trabajo a distancia con Mac del Norte.',
+        '¿Trabajas de forma remota?' => 'Sí. Vivo en Cuernavaca, Morelos, y busco trabajo híbrido o remoto. Trabajé cuatro años a distancia con Mac del Norte.',
         '¿Puedes viajar?' => 'Sí, tengo disponibilidad para viajar.',
         '¿Con qué tecnologías trabajas?' => 'Sobre todo con Laravel, PHP y MySQL. Uso React para pantallas interactivas y React Native para apps móviles.',
         '¿Sigues estudiando?' => 'Sí, estudio en el Instituto Tecnológico de Zacatepec. Puedo trabajar a tiempo completo mientras termino.',
